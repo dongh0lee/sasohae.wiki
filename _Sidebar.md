@@ -3,7 +3,7 @@
  <ul>
   <li><a href="https://github.com/TnIoP/sasohae/wiki/Tech">Tech</li>
   <li><a href="https://github.com/TnIoP/sasohae/wiki/Schedule">Schedule</li>
-  <li><a href="">Rules</li>
+  <li><a href="https://github.com/TnIoP/sasohae/wiki/Rules">Rules</li>
  </ul>
 <h1>🛠 Trouble Shooting</h1>
  <ul>
