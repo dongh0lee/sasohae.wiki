@@ -8,7 +8,9 @@
 * 이성진: https://github.com/Johnberman-J
 
 ## 🎨Back-End 기술스택
-
+<p align="center">
+<img width="1123" src="https://user-images.githubusercontent.com/86252835/151390095-3e38fc2b-985b-43a5-8835-2b62759290bf.png"> <br>
+</p>
 
 ## 🛠프로젝트 구조
 <p align="center">
