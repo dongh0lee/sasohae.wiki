@@ -1,1 +1,5 @@
-## Trouble Shooting
+## 서버의 MongoDB 접속 문제
+
+## 실시간 랭킹 구현 문제
+
+## Jenkins 도입시 발생한 메모리 문제
