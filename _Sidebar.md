@@ -11,6 +11,6 @@
  </ul>
 <h1>📚 Documents</h1>
  <ul>
-  <li><a href="">Appendix</li>
+  <li><a href="https://github.com/TnIoP/sasohae/wiki/Appendix">Appendix</li>
   <li><a href="">References</li>
  </ul>
